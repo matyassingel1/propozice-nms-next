@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[73018,["/propozice-nms-next/_next/static/chunks/0vj01aqg~-b93.js","/propozice-nms-next/_next/static/chunks/0fk2yqck_.j9r.js"],"ViewportBoundary"]
+3:I[73018,["/propozice-nms-next/_next/static/chunks/0vj01aqg~-b93.js","/propozice-nms-next/_next/static/chunks/0fk2yqck_.j9r.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kontakt — NMS, s.r.o. | K Ryšánce 1668/16, Praha 4 — Krč"}],["$","meta","1",{"name":"description","content":"Sídlo K Ryšánce 1668/16, 147 00 Praha 4 — Krč. Jednatel Ing. Marek Svoboda. 100% společník NEMCONSULT s.r.o. IČO 28161173."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"el1DqwugJnXVrzVQNTSti"}
